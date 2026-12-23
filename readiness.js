@@ -1,16 +1,18 @@
-/* The readiness form stays in the browser. The action is a placeholder. */
+/* Client-side checks stay on this page. A valid submit POSTs to Kit. */
 function initReadiness() {
   const form = document.querySelector("#readiness-form");
   const status = document.querySelector("#form-status");
-  if (!form || !status) return;
+  if (!form) return;
   form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!form.checkValidity()) {
-      form.reportValidity();
+    if (form.checkValidity()) {
+      if (status) status.textContent = "";
       return;
     }
-    status.textContent =
-      "Nothing was sent. This form is not connected. The action is a placeholder, and no third-party form service received these answers.";
+    event.preventDefault();
+    form.reportValidity();
+    if (status) {
+      status.textContent = "Check the required fields, then submit again.";
+    }
   });
 }
 
