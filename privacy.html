@@ -34,14 +34,15 @@
           <p class="index">05 — Privacy</p>
           <h1 id="hero-title">This site does not collect personal data.</h1>
           <span class="draw-rule" aria-hidden="true"></span>
-          <p class="lede">Last updated November 18, 2026. This page covers these website files. The extension is described after that.</p>
+          <p class="lede">Last updated December 23, 2026. This page covers these website files. The extension is described after that.</p>
           <p><a href="https://docs.google.com/document/d/19zp2edPdvToA8Zb9_doQaqtQ38WDxE1VeCoMQ7hhN_I/preview">Canonical public privacy policy</a></p>
         </section>
         <h2>The website</h2>
         <p>
           These pages are static. There are no accounts, no cookies set by ElevatorUnits, no analytics,
           and no advertising. Fonts are files shipped with the site. The pages do not call Google Fonts,
-          a payment processor, or a form vendor.
+          a payment processor, or a form vendor. The Pro checkout link opens Gumroad. This site does
+          not load Gumroad's checkout, and it does not collect payment details.
         </p>
         <p>
           The sample lookup compares what you type with a Palm Beach file included in the page. The
@@ -54,10 +55,8 @@
           form service. If the script does not run, the browser posts to that placeholder on this same
           page, still not to a form vendor.
         </p>
-        <p>The reserve button’s address is <code>#stripe-placeholder</code>. It does not open Stripe and it does not charge a card.</p>
         <h2>The extension</h2>
         <p>
-          ElevatorUnits does not collect personal data, and it does not send personal data anywhere.
           Lookups run on the device. The extension reads the address, name, or license number you
           highlight, compares it with a copy of the Florida DBPR elevator file stored in that browser
           and with the City of Miami, Miami Beach, Broward, Miami-Dade, and Central Florida Tourism
@@ -69,21 +68,38 @@
           when the browser closes.
         </p>
         <p>
-          The only network call from the extension is a download of the public DBPR elevator extract
-          from
+          Lookups do not send the highlighted text, the lookup result, or an account. The public DBPR
+          elevator extract is downloaded from
           <a href="https://www2.myfloridalicense.com/sto/file_download/extracts/elevator.csv">https://www2.myfloridalicense.com/sto/file_download/extracts/elevator.csv</a>.
           The city, county, and district lists are shipped with the extension. They are not a separate
-          download.
-          The request does not include the highlighted text, the lookup result, or an account.
+          download. That download request does not include the highlighted text, the lookup result, or
+          an account.
         </p>
         <p>
           The extension does not use accounts, cookies, analytics, advertising, or
           <code>chrome.storage.sync</code>. It does not sell data. It does not use data for credit or
-          lending. Removing the extension deletes the extract and the last lookup from that browser.
+          lending. ElevatorUnits collects no payment details, analytics, or user accounts. Removing the
+          extension deletes the extract and the last lookup from that browser.
+        </p>
+        <h2>Optional Pro license check</h2>
+        <p>
+          Pro is optional. When a Pro user enters or refreshes a Gumroad license key, the extension
+          sends a request to
+          <a href="https://api.gumroad.com/v2/licenses/verify">https://api.gumroad.com/v2/licenses/verify</a>.
+          That request is used only for this check. It sends only the license key and the Gumroad
+          product ID to Gumroad to verify subscription status. It never transmits addresses, searches,
+          saved units, or browsing history.
+        </p>
+        <p>
+          The verification status is stored locally in <code>chrome.storage.local</code>, with a 7-day
+          offline grace period. Gumroad handles billing and receipts under
+          <a href="https://gumroad.com/privacy">Gumroad's own privacy policy</a>. ElevatorUnits collects
+          no payment details, analytics, or user accounts.
         </p>
         <p>
           <code>docs/PRIVACY.md</code> in the project, last updated October 30, 2026, describes the DBPR
-          download. This page also names the city, county, and district lists shipped with the extension.
+          download. This page also names the city, county, and district lists shipped with the extension,
+          and the optional Gumroad license check.
         </p>
       </main>
       <footer class="site-footer">
