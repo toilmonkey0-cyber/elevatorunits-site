@@ -358,6 +358,32 @@ h1 {
   color: var(--color-accent);
 }
 
+.plan-grid {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.eu-card h2.plan-price {
+  font-size: clamp(1.8rem, 6cqi, 2.6rem);
+  color: var(--color-accent);
+  margin-block-end: 0.2rem;
+}
+
+.eu-card ul,
+.eu-card ol,
+.prose ol {
+  margin: 0.4rem 0 0;
+  padding-inline-start: 1.2rem;
+}
+
+.eu-card li {
+  margin: 0.4rem 0 0;
+}
+
+.eu-card .eu-button {
+  margin-block-start: 0.75rem;
+}
+
 .lookup-form,
 .readiness-form {
   display: grid;
@@ -461,7 +487,8 @@ textarea:user-invalid {
   .band,
   .prose,
   .lookup-form,
-  .readiness-form {
+  .readiness-form,
+  .plan-grid {
     max-inline-size: 46rem;
   }
 
@@ -485,6 +512,11 @@ textarea:user-invalid {
     grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.8fr);
     gap: 1.25rem;
     align-items: start;
+  }
+
+  .plan-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
   }
 }
 
