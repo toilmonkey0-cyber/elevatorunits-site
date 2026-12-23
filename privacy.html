@@ -32,16 +32,16 @@
       <main id="content" class="prose">
         <section class="hero" aria-labelledby="hero-title">
           <p class="index">05 — Privacy</p>
-          <h1 id="hero-title">This site does not collect personal data.</h1>
+          <h1 id="hero-title">Lookups stay in the browser. Forms send details to Kit.</h1>
           <span class="draw-rule" aria-hidden="true"></span>
-          <p class="lede">Last updated November 18, 2026. This page covers these website files. The extension is described after that.</p>
+          <p class="lede">Last updated December 23, 2026. This page covers these website files. The extension is described after that.</p>
           <p><a href="https://docs.google.com/document/d/19zp2edPdvToA8Zb9_doQaqtQ38WDxE1VeCoMQ7hhN_I/preview">Canonical public privacy policy</a></p>
         </section>
         <h2>The website</h2>
         <p>
           These pages are static. There are no accounts, no cookies set by ElevatorUnits, no analytics,
-          and no advertising. Fonts are files shipped with the site. The pages do not call Google Fonts,
-          a payment processor, or a form vendor.
+          and no advertising. Fonts are files shipped with the site. The pages do not call Google Fonts
+          or a payment processor. Newsletter and readiness submissions go to Kit, as described below.
         </p>
         <p>
           The sample lookup compares what you type with a Palm Beach file included in the page. The
@@ -49,10 +49,19 @@
           DBPR extract.
         </p>
         <p>
-          The readiness form’s action is <code>#form-placeholder</code>. The page script stops the
-          submit and shows that nothing was sent. It does not call a server. There is no third-party
-          form service. If the script does not run, the browser posts to that placeholder on this same
-          page, still not to a form vendor.
+          The sample lookup stays in the browser. The newsletter and readiness forms are the website
+          features that send personal details off this site.
+        </p>
+        <h2>Newsletter &amp; Readiness Check Forms (Kit)</h2>
+        <p>
+          The newsletter form on the landing page and the readiness check form send the details you
+          submit to Kit (<a href="https://kit.com">kit.com</a>). Kit handles readiness check requests
+          and ElevatorUnits email updates. Every Kit email includes a one-click unsubscribe link.
+        </p>
+        <p>
+          The newsletter form sends the email address. The readiness check sends the name, email,
+          optional phone, role, building address, and optional note. Submitting the readiness check
+          also subscribes that email address to ElevatorUnits updates.
         </p>
         <p>The reserve button’s address is <code>#stripe-placeholder</code>. It does not open Stripe and it does not charge a card.</p>
         <h2>The extension</h2>

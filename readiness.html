@@ -35,35 +35,42 @@
           <h1 id="hero-title">Door lock readiness check.</h1>
           <span class="draw-rule" aria-hidden="true"></span>
           <p class="lede">
-            Tell us which building you want checked against the public record. This form does not send
-            your answers. It is not code advice, and it does not say a monitor is installed. Enforcement
-            of ASME A17.3-2020 §3.10.12, adopted in FAC 61C-5.001, is August 1, 2029.
+            Tell us which building you want checked against the public record. It is not code advice,
+            and it does not say a monitor is installed. Enforcement of ASME A17.3-2020 §3.10.12,
+            adopted in FAC 61C-5.001, is August 1, 2029.
           </p>
         </section>
-        <form class="readiness-form eu-card" id="readiness-form" action="#form-placeholder" method="post">
+        <form
+          class="readiness-form eu-card"
+          id="readiness-form"
+          action="https://app.kit.com/forms/10373828/subscriptions"
+          method="post"
+          data-sv-form="10373828"
+          data-uid="8891caec2a"
+        >
           <div class="field">
             <label for="name">Name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required enterkeyhint="next" />
+            <input id="name" name="fields[first_name]" type="text" autocomplete="name" required enterkeyhint="next" />
           </div>
           <div class="field">
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required enterkeyhint="next" />
+            <input id="email" name="email_address" type="email" autocomplete="email" required enterkeyhint="next" spellcheck="false" />
           </div>
           <div class="field">
             <label for="phone">Phone <span class="muted">(optional)</span></label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel" enterkeyhint="next" />
+            <input id="phone" name="fields[phone]" type="tel" autocomplete="tel" enterkeyhint="next" />
           </div>
           <fieldset class="choices">
             <legend class="choice-legend">You are</legend>
-            <label class="choice"><input type="radio" name="role" value="contractor" required /> An elevator contractor</label>
-            <label class="choice"><input type="radio" name="role" value="property-manager" /> A property or community manager</label>
-            <label class="choice"><input type="radio" name="role" value="other" /> Someone else</label>
+            <label class="choice"><input type="radio" name="fields[role]" value="contractor" required /> An elevator contractor</label>
+            <label class="choice"><input type="radio" name="fields[role]" value="property-manager" /> A property or community manager</label>
+            <label class="choice"><input type="radio" name="fields[role]" value="other" /> Someone else</label>
           </fieldset>
           <div class="field">
             <label for="address">Building address</label>
             <input
               id="address"
-              name="address"
+              name="fields[building_address]"
               type="text"
               autocomplete="street-address"
               required
@@ -74,12 +81,14 @@
           </div>
           <div class="field">
             <label for="note">What you want checked <span class="muted">(optional)</span></label>
-            <textarea id="note" name="note" enterkeyhint="done"></textarea>
+            <textarea id="note" name="fields[readiness_note]" enterkeyhint="done"></textarea>
           </div>
-          <button class="eu-button eu-button-primary" type="submit">Submit the readiness check</button>
-          <p class="form-status" id="form-status" role="status">
-            Submitting stays on this page. The action is #form-placeholder. Nothing is transmitted.
+          <p class="form-disclosure" id="form-disclosure">
+            Submitting sends your readiness check request and also subscribes you to ElevatorUnits
+            email updates (delivered via Kit; unsubscribe anytime).
           </p>
+          <button class="eu-button eu-button-primary" type="submit" aria-describedby="form-disclosure">Submit the readiness check</button>
+          <p class="form-status" id="form-status" role="status"></p>
         </form>
       </main>
       <footer class="site-footer">
@@ -88,6 +97,7 @@
           <a href="dlm.html">The 2029 explainer</a>.
         </p>
         <p>Contact <a href="mailto:healthyinterest640@agentmail.to">healthyinterest640@agentmail.to</a>.</p>
+        <p>Sponsor or partner: <a href="mailto:healthyinterest640@agentmail.to">healthyinterest640@agentmail.to</a></p>
       </footer>
     </div>
     <script src="readiness.js"></script>
